@@ -5,21 +5,21 @@
 class Flmnt < Formula
   desc "The developer CLI for the flmnt event-stream memory platform"
   homepage "https://flmnt.dev"
-  version "2.2.0"
+  version "2.3.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mmmnt/flmnt-cli/releases/download/v2.2.0/flmnt_2.2.0_darwin_amd64.tar.gz"
-      sha256 "4d24bc2696aecae629d67fa81fafb2285536b887208cc82b15ee518501c2a448"
+      url "https://github.com/mmmnt/flmnt-cli/releases/download/v2.3.0/flmnt_2.3.0_darwin_amd64.tar.gz"
+      sha256 "3b67ba22a10f7f20cfcdeab682134a3bf75cda8351d607551d3315f10bd0cf57"
 
       define_method(:install) do
         bin.install "flmnt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mmmnt/flmnt-cli/releases/download/v2.2.0/flmnt_2.2.0_darwin_arm64.tar.gz"
-      sha256 "0282e4249c65846b9daed80c0a4d1652f624361486e6bcba7697a05880ffbf4f"
+      url "https://github.com/mmmnt/flmnt-cli/releases/download/v2.3.0/flmnt_2.3.0_darwin_arm64.tar.gz"
+      sha256 "0c5a1e2aac5a0920b8493d5e6ddd9c1d79f40cc26225e84e8515209234bf3af8"
 
       define_method(:install) do
         bin.install "flmnt"
@@ -29,15 +29,15 @@ class Flmnt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mmmnt/flmnt-cli/releases/download/v2.2.0/flmnt_2.2.0_linux_amd64.tar.gz"
-      sha256 "5154b6659a943084c437406bcb25d8765f79302295daf791862ef72b7601fbad"
+      url "https://github.com/mmmnt/flmnt-cli/releases/download/v2.3.0/flmnt_2.3.0_linux_amd64.tar.gz"
+      sha256 "1a9350193f2cf4735135af7bd0a28405491131f94e178337eaf43286de6a6044"
       define_method(:install) do
         bin.install "flmnt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mmmnt/flmnt-cli/releases/download/v2.2.0/flmnt_2.2.0_linux_arm64.tar.gz"
-      sha256 "ab05ceb14d5dff8addb97bd830402ee1abb84c4c1e660f858d6b3c530f1b1819"
+      url "https://github.com/mmmnt/flmnt-cli/releases/download/v2.3.0/flmnt_2.3.0_linux_arm64.tar.gz"
+      sha256 "523cd7a456cc892ad414cced8d035f897d8f40ea7211d109d0281f417c7136cb"
       define_method(:install) do
         bin.install "flmnt"
       end
